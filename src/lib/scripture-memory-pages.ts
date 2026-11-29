@@ -27,15 +27,11 @@ export const scriptureMemoryTextPages: Record<string, TextPage> = {
   "co-op-memory-verses": {
     title: "Co-op Memory Verses",
     eyebrow: "Scripture Memory",
-    intro: "John 1:1-5 & 14",
+    intro: "Isaiah 9:6-7",
     bodyClass: "scripture-passage",
     paragraphs: [
-      "1 In the beginning was the Word, and the Word was with God, and the Word was God.",
-      "2 The same was in the beginning with God.",
-      "3 All things were made by him; and without him was not any thing made that was made.",
-      "4 In him was life; and the life was the light of men.",
-      "5 And the light shineth in darkness; and the darkness comprehended it not.",
-      "14 And the Word was made flesh, and dwelt among us, and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth."
+      "6 For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "7 Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this."
     ],
     cta: ["Back to Scripture Memory", "/scripture-memory-1"],
   },
