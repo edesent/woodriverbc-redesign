@@ -25,9 +25,8 @@ export const scriptureMemoryLinks: Record<string, string> = {
 
 export const scriptureMemoryTextPages: Record<string, TextPage> = {
   "co-op-memory-verses": {
-    title: "Co-op Memory Verses",
-    eyebrow: "Scripture Memory",
-    intro: "Isaiah 9:6-7",
+    title: "Isaiah 9:6-7",
+    eyebrow: "Co-op Memory Verses",
     bodyClass: "scripture-passage",
     paragraphs: [
       "6 For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
