@@ -31,7 +31,6 @@ import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { BibleSearch } from "./bible-search";
 import { ContactForm } from "./contact-form";
 import { EventDetailsModal } from "./event-details-modal";
-import { MensSteakFryForm } from "./mens-steak-fry-form";
 import { VisitorForm } from "./visitor-form";
 import {
   aliases,
@@ -88,9 +87,9 @@ export async function generateMetadata({
   if (key === "home") return {};
   if (key === "events/mens-steak-fry") {
     return {
-      title: "Men's Steak Fry — Wood River Baptist Church",
+      title: "Men's Steak Fry: Registration Closed",
       description:
-        "Register for the free Men's Steak Fry at Wood River Baptist Church on Friday, July 24, 2026 at 6:00 PM.",
+        "Registration for the July 24, 2026 Men's Steak Fry is closed. View upcoming events at Wood River Baptist Church.",
     };
   }
   if (key.startsWith("events/")) return { title: "Wood River Baptist Church" };
@@ -468,7 +467,7 @@ function MensSteakFryPage() {
             </li>
             <li>
               <CalendarDays size={20} aria-hidden />
-              <span>Please RSVP by Tuesday, July 21.</span>
+              <span>This event has passed.</span>
             </li>
             <li>
               <Phone size={20} aria-hidden />
@@ -488,13 +487,11 @@ function MensSteakFryPage() {
         </section>
 
         <section className="steak-fry-registration">
-          <p className="eyebrow">RSVP by July 21</p>
-          <h2>Sign up for the Steak Fry</h2>
-          <p>
-            Register yourself and list the names of any guests you plan to bring. Please
-            also tell us about any dietary needs so we can prepare for you.
-          </p>
-          <MensSteakFryForm />
+          <h2>Registration closed</h2>
+          <p>The July 24, 2026 Steak Fry has already taken place.</p>
+          <Link className="button primary inline" href="/events">
+            Upcoming Events <ArrowRight size={14} aria-hidden />
+          </Link>
         </section>
       </div>
 
