@@ -200,12 +200,6 @@ export default async function Page({
 function HomePage() {
   return (
     <>
-      <section aria-label="Living Nativity songs" style={{ background: "var(--pine-dark)", color: "var(--paper)", padding: "16px", textAlign: "center" }}>
-        <p style={{ margin: "0 0 10px", fontWeight: 600 }}>26th Annual Living Nativity</p>
-        <a className="button primary inline" href="/living-nativity-songs.html">
-          Living Nativity Songs <ArrowRight size={18} />
-        </a>
-      </section>
       <section className="hero">
         <div className="hero-media">
           <Image src="/hero-image-wrbc.png" alt="" fill priority sizes="100vw" />
